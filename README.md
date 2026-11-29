@@ -1,5 +1,9 @@
 # MTG Deck Proxy Generator
 
+> **Status:** Works. Hobby project.
+>
+> **Family:** Hobby
+
 Automatically generate printable MTG deck proxies from a card list.
 
 ## Features
